@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thời tiết hôm nay</title>
+   <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🌤️ Thời tiết hôm nay</h1>
+            <p>Kiểm tra thời tiết tại bất kỳ đâu trên thế giới</p>
+        </div>
+
+        <div class="search-container">
+            <input type="text" class="search-input" id="cityInput" placeholder="Nhập tên thành phố (VD: Hà Nội, Ho Chi Minh)">
+            <button class="search-btn" onclick="searchWeather()">🔍 Tìm</button>
+            <button class="location-btn" onclick="getCurrentLocationWeather()">📍 Vị trí hiện tại</button>
+        </div>
+
+        <div id="weatherContent">
+            <div class="loading">
+                <div class="spinner"></div>
+                Đang tải thời tiết cho vị trí của bạn...
+            </div>
+        </div>
+    </div>
+
+<script src="weather.js"></script>
+</body>
+</html>
